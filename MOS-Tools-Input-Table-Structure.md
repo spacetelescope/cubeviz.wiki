@@ -12,8 +12,8 @@ Column Name    | Description
 `spectrum2d`   | The *relative* path of the 2d spectrum files (see above).
 `cutout`       | The *relative* path of the cutout images (see above).
 `slit_pos`  | The center point of the aperture, in units of `cutout`.
-`slit_width`    | This is the spatial extent in the x-direction of the aperture overlay, centered on `overlay_pos`.
-`slit_length`    | This is the spatial extent in the y-direction of the aperture overlay, centered on the `overlay_pos`.
+`slit_width`    | This is the spatial extent in the x-direction of the aperture overlay, centered on (`ra`, `dec`).
+`slit_length`    | This is the spatial extent in the y-direction of the aperture overlay, centered on the (`ra`, `dec`).
 
 Any other columns are not used by the MOS tool (but can be used by the table viewer, scatter plot, etc, and will be shown in the information panel), so feel free to add whatever else.
 
