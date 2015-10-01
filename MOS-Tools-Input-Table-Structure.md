@@ -27,6 +27,6 @@ Column Name           | Description
 `cutout_x_size`       | The size in `x` of the cutout, in angular units.
 `cutout_y_size`       | The size in `y` of the cutout, in angular units.
 `spatial_pixel_scale` | The pixel scale in angular units per pixel units.
-`slit_pa`             | The slit pa in angular units.
+`slit_pa`             | The slit position angle in angular units.
 
 An example of using a table and the cutout helper tool can be seen [here](https://gist.github.com/larrybradley/0ab68feb1e0fd386b120).
