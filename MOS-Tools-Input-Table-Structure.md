@@ -22,8 +22,8 @@ To pre-generate the cutouts requires a separate table with information on each r
 Column Name           | Description
 --------------------- | -----------
 `id`                  | The source id.
-`ra`                  | The source RA.
-`dec`                 | The source Dec.
+`ra`                  | The RA of the center of the slit.
+`dec`                 | The Dec of the center of the slit.
 `cutout_x_size`       | The size in `x` of the cutout, in angular units.
 `cutout_y_size`       | The size in `y` of the cutout, in angular units.
 `spatial_pixel_scale` | The pixel scale in angular units per pixel units.
