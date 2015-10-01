@@ -15,6 +15,3 @@ Column Name    | Description
 `overlay_y`    | This is the spatial extent in the y-direction of the aperture overlay, centered on the `overlay_pos`.
 
 Any other columns are not used by the MOS tool (but can be used by the table viewer, scatter plot, etc, and will be shown in the information panel), so feel free to add whatever else.
-
-
-Nick
