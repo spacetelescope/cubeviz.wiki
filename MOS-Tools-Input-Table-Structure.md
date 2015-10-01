@@ -11,7 +11,7 @@ Column Name    | Description
 `spectrum1d`   | The *relative* path of the 1d spectrum files, including its name. E.g. if this table file exists at `/Users/nearl/my_mos_data/table.dat` and the 1d spectrum file is in `/Users/nearl/my_mos_data/my_1d_spectra/012345.1d.spectrum.fits`, then I would use `my_1d_spectra/012345.1d.spectrum.fits`.
 `spectrum2d`   | The *relative* path of the 2d spectrum files (see above).
 `cutout`       | The *relative* path of the cutout images (see above).
-`slit_pos`  | The center point of the aperture, in units of `cutout`.
+`slit_pos`  | The center point of the aperture, in units of `cutout`.  QUESTION:  will this ever be different than the source (`ra`, `dec`)??
 `slit_width`    | This is the spatial extent in the x-direction of the aperture overlay, centered on (`ra`, `dec`).
 `slit_length`    | This is the spatial extent in the y-direction of the aperture overlay, centered on the (`ra`, `dec`).
 
