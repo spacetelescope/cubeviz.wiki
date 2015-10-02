@@ -6,8 +6,8 @@ The first row of the table must contain the column names (preferably all lowerca
 Column Name    | Description
 -------------- | -----------
 `id`           | ID of source
-`ra`           | RA of center of the slit (not of the source) (format: 17h58m32.58s)
-`dec`          | Dec of center of the slit (not of the source) (format: 66d40m09.88s)
+`ra`           | RA of center of the slit (not of the source) (format: either as a string, e.g. "17h58m32.58s", or in decimal degrees)
+`dec`          | Dec of center of the slit (not of the source) (format: either as a string, e.g. "66d40m09.88s", or in decimal degrees)
 `spectrum1d`   | The *relative* path of the 1d spectrum files, including its name. E.g. if this table file exists at `/Users/nearl/my_mos_data/table.dat` and the 1d spectrum file is in `/Users/nearl/my_mos_data/my_1d_spectra/012345.1d.spectrum.fits`, then I would use `my_1d_spectra/012345.1d.spectrum.fits`.
 `spectrum2d`   | The *relative* path of the 2d spectrum files (see above).
 `cutout`       | The *relative* path of the cutout images (see above).
