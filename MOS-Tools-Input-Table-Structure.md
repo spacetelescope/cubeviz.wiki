@@ -6,7 +6,7 @@ The first row of the table must contain the column names (preferably all lowerca
 Column Name    | Description
 -------------- | -----------
 `id`           | ID of source
-`ra`           | RA of center of the slit (not of the source)
+`ra`           | RA of center of the slit (not of the source) (format: 17h58m32.58s)
 `dec`          | Dec of center of the slit (not of the source)
 `spectrum1d`   | The *relative* path of the 1d spectrum files, including its name. E.g. if this table file exists at `/Users/nearl/my_mos_data/table.dat` and the 1d spectrum file is in `/Users/nearl/my_mos_data/my_1d_spectra/012345.1d.spectrum.fits`, then I would use `my_1d_spectra/012345.1d.spectrum.fits`.
 `spectrum2d`   | The *relative* path of the 2d spectrum files (see above).
@@ -22,7 +22,7 @@ To pre-generate the cutouts requires a separate table with information on each r
 Column Name           | Description
 --------------------- | -----------
 `id`                  | The source id.
-`ra`                  | The RA of the center of the slit.
+`ra`                  | The RA of the center of the slit. (format: 17h58m32.58s)
 `dec`                 | The Dec of the center of the slit.
 `cutout_x_size`       | The size in `x` of the cutout, in angular units.
 `cutout_y_size`       | The size in `y` of the cutout, in angular units.
