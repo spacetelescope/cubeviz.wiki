@@ -3,7 +3,7 @@ These instructions are for alpha testers of `cubeviz` to ensure that they have t
 ## Install Miniconda
 Follow the [installation instructions](https://conda.io/docs/user-guide/install/index.html#regular-installation) found on the `miniconda` website. When asked whether `miniconda` should be appended to your system `PATH`, make sure to select `yes`.
 
-Note that we have encountered issues with older versions of `miniconda`, so if you already have it installed, it might be a good idea to update.
+_**Note that we have encountered issues with older versions of `miniconda`, so if you already have it installed, it might be a good idea to update.**_
 
 ## Create a New Environment
 We currently recommend that testers should create a fresh test environment every time they wish to experiment with the latest development version of `cubeviz`.
