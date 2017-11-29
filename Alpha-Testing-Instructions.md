@@ -18,9 +18,9 @@ By default, this will create a new conda environment called `cubeviz-testing`.
 
 If you want a different environment name, then you can do:
 ```bash
-$ conda env create -n <environment-name> -f /path/to/test-environment.yml
+$ conda env create -n <environment name> -f /path/to/test-environment.yml
 ```
-where `<environment-name>` is the name of the environment.
+where `<environment name>` is the name of the environment.
 
 
 3. Use the following command to activate the new environment:
