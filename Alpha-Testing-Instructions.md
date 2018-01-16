@@ -14,7 +14,7 @@ We currently recommend that testers should create a fresh test environment every
 $ conda env create -f /path/to/test-environment.yml
 ```
 
-By default, this will create a new conda environment called `cubeviz-testing`.
+This will create a new conda environment called `cubeviz-testing`.
 
 If you want a different environment name, then you can do:
 ```bash
