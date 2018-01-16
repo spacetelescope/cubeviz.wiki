@@ -8,7 +8,7 @@ _**Note that we have encountered issues with older versions of `miniconda`, so i
 ## Create a New Environment
 We currently recommend that testers should create a fresh test environment every time they wish to experiment with the latest development version of `cubeviz`.
 
-1. Copy the contents of the [test-environment.yml](https://raw.githubusercontent.com/spacetelescope/cubeviz/master/test-environment.yml) file to a new file called `test-environment.yml` on your system.
+1. Download this file [test-environment.yml](https://raw.githubusercontent.com/spacetelescope/cubeviz/master/test-environment.yml).
 2. Create a new conda environment with the following command:
 ```bash
 $ conda env create -f /path/to/test-environment.yml
