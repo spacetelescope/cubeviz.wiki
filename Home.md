@@ -5,7 +5,7 @@ Some fun stuff to do with these tools are
 * [Demos](demos)
 
 Developers
-* [Tests](How-to-Run-Tests)
+* [How to Run Tests](How-to-Run-Tests)
 
 Some information from the [Trello board](https://trello.com/b/WmEl9LYa/cuebviz-i-ii-iii) now in the wiki
   * [References and Resources](References-and-Resources)
