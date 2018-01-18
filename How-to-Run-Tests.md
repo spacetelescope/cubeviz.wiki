@@ -1,4 +1,4 @@
-First, you must install `pytest-qt` in your virtual environment using `pip install pytest-qt`.
+First, you must install `pytest-astropy` and `pytest-qt` in your virtual environment using `pip install pytest-astropy pytest-qt`.
 
 Second, to run the tests:
   * Run the command `./setup.py test` from the top-level directory
