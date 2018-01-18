@@ -4,6 +4,9 @@ Some fun stuff to do with these tools are
 * [Install it](https://github.com/spacetelescope/cube-tools/blob/master/README.md)
 * [Demos](demos)
 
+Developers
+* [Tests](Tests)
+
 Some information from the [Trello board](https://trello.com/b/WmEl9LYa/cuebviz-i-ii-iii) now in the wiki
   * [References and Resources](References-and-Resources)
   * [Use cases, test data sets, UI Sketch](Use-cases,-test-data-sets,-UI-sketch)
