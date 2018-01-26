@@ -51,5 +51,5 @@ $ conda env list
 #### Removing an environment
 You cannot remove an environment that is currently active
 ```bash
-$ conda env remove <environment name>
+$ conda env remove -n <environment name>
 ```
