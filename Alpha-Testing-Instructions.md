@@ -53,3 +53,9 @@ You cannot remove an environment that is currently active
 ```bash
 $ conda env remove -n <environment name>
 ```
+
+## Updating the Enviornment
+TO update the environment using the `.yml` file please use the following command:
+```
+conda env update -f test-environment.yml
+``` 
