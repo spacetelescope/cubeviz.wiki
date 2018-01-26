@@ -55,7 +55,7 @@ $ conda env remove -n <environment name>
 ```
 
 ## Updating the Enviornment
-T0 update the environment using the `.yml` file please use the following command:
+To update the environment using the `.yml` file please use the following command:
 ```
 conda env update -f test-environment.yml
 ``` 
