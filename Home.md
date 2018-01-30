@@ -4,6 +4,9 @@ Some fun stuff to do with these tools are
 * [Install it](https://github.com/spacetelescope/cube-tools/blob/master/README.md)
 * [Demos](demos)
 
+IFU File Formats
+* [Default File Formats](Default-File-Formats)
+
 Developers
 * [How to Run Tests](How-to-Run-Tests)
 
