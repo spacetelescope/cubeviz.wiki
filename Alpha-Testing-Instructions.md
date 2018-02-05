@@ -7,38 +7,51 @@ Follow the [installation instructions](https://conda.io/docs/user-guide/install/
 
 _**Note that we have encountered issues with older versions of `miniconda`, so if you already have it installed, it might be a good idea to update.**_
 
-## Create a New Environment
-We currently recommend that testers should create a fresh test environment every time they wish to experiment with the latest development version of `cubeviz`.
+## Create a New Cubeviz Test Environment
 
-1. Download this file [test-environment.yml](https://raw.githubusercontent.com/spacetelescope/cubeviz/master/test-environment.yml)  (Right click on the link and save file)
-2. Create a new conda environment with the following command:
+
+_**Below is a new method (as of Feb 5, 2018) to install `cubeviz` for testers. You can delete your old conda cubeviz test environments as this uses a new conda environment name.**_
+
+
+1. Download this file [create_cubeviz_test_env](https://github.com/spacetelescope/cubeviz/blob/master/scripts/create_cubeviz_test_env)  (Right click on the link and save file or use `wget --no-check-certificate https://raw.githubusercontent.com/spacetelescope/cubeviz/master/scripts/create_cubeviz_test_env` on the command line)
+2. Create a new cubeviz test conda environment with the following command:
 ```bash
-$ conda env create -f /path/to/test-environment.yml
+$ sh create_cubeviz_test_env
 ```
 
-This will create a new conda environment called `cubeviz-testing`.
+This will create a new conda environment called `test-cubeviz-conda`.
 
-If you want a different environment name, then you can do:
+## Use the Cubeviz Test Environment
+
+1. Use the following command to activate the new environment:
 ```bash
-$ conda env create -n <environment name> -f /path/to/test-environment.yml
-```
-where `<environment name>` is the name of the environment.
-
-
-3. Use the following command to activate the new environment:
-```bash
-$ source activate cubeviz-testing
+$ source activate test-cubeviz-conda
 ```
 
-4. Launch cubeviz:
+2. Launch cubeviz:
 ```bash
 $ cubeviz
 ```
 
-5. When finished, deactivate the `cubeviz-testing` environment:
+3. When finished, deactivate the `test-cubeviz-conda` environment:
 ```bash
 $ source deactivate
 ```
+
+## Update a Your Cubeviz Test Environment
+
+1. Go into your `conda test-cubeviz-conda` environment if you are not in it already:
+```bash
+$ source activate test-cubeviz-conda
+```
+
+2. Update your environment:
+
+```bash
+$ update_cubeviz_test_env
+```
+
+The conda package manager will find packages with changes and update them in your environment.
 
 ## Managing environments
 The following conda commands can be used to manage your environments.
@@ -53,9 +66,3 @@ You cannot remove an environment that is currently active
 ```bash
 $ conda env remove -n <environment name>
 ```
-
-## Updating the Enviornment
-To update the environment using the `.yml` file please use the following command:
-```
-conda env update -f test-environment.yml
-``` 
