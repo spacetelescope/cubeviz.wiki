@@ -46,7 +46,7 @@ $ source deactivate
 $ source activate test-cubeviz-conda
 ```
 
-2. Update your environment:
+2. Update your environment by running the `update_cubeviz_test_env` script. This script should automatically be available in your test environment, so there's no need to download it:
 
 ```bash
 $ update_cubeviz_test_env
