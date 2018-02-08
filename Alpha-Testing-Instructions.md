@@ -14,7 +14,8 @@ _**Below is a new method (as of Feb 5, 2018) to install `cubeviz` for testers. Y
 
 
 1. Download this file [create_cubeviz_test_env](https://raw.githubusercontent.com/spacetelescope/cubeviz/master/scripts/create_cubeviz_test_env)  (Right click on the link and save file or use `wget --no-check-certificate https://raw.githubusercontent.com/spacetelescope/cubeviz/master/scripts/create_cubeviz_test_env` on the command line)
-2. Create a new cubeviz test conda environment with the following command:
+2. Open a terminal and change directory to where you saved the file
+3. Create a new cubeviz test conda environment with the following command:
 ```bash
 $ sh create_cubeviz_test_env
 ```
