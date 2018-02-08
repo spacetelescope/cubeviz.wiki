@@ -1,6 +1,6 @@
 These instructions are for alpha testers of `cubeviz` to ensure that they have the latest development version of `cubeviz` and all of its dependencies.
 
-We will first create a Python environment where we will install Cubeviz and its dependencies.  The Python environment is created using a package called Miniconda.  So, first you will install Miniconda. Next you will download a file which has all of the information in order to install Cubeviz in an environment within Miniconda.
+We will first create a Python environment where we will install Cubeviz and its dependencies.  The Python environment is created using a package called Miniconda.  So, first you will install Miniconda. Next you will download and run a script that creates a new, isolated Miniconda environment with the development version of Cubeviz and all of its dependencies. You can then activate this environment and run Cubeviz!
 
 ## Install Miniconda
 Follow the [installation instructions](https://conda.io/docs/user-guide/install/index.html#regular-installation) found on the `miniconda` website. When asked whether `miniconda` should be appended to your system `PATH`, make sure to select `yes`.
