@@ -13,7 +13,7 @@ _**Note that we have encountered issues with older versions of `miniconda`, so i
 _**Below is a new method (as of Feb 5, 2018) to install `cubeviz` for testers. You can delete your old conda cubeviz test environments as this uses a new conda environment name.**_
 
 
-1. Download this file [create_cubeviz_test_env](https://github.com/spacetelescope/cubeviz/blob/master/scripts/create_cubeviz_test_env)  (Right click on the link and save file or use `wget --no-check-certificate https://raw.githubusercontent.com/spacetelescope/cubeviz/master/scripts/create_cubeviz_test_env` on the command line)
+1. Download this file [create_cubeviz_test_env](https://raw.githubusercontent.com/spacetelescope/cubeviz/master/scripts/create_cubeviz_test_env)  (Right click on the link and save file or use `wget --no-check-certificate https://raw.githubusercontent.com/spacetelescope/cubeviz/master/scripts/create_cubeviz_test_env` on the command line)
 2. Create a new cubeviz test conda environment with the following command:
 ```bash
 $ sh create_cubeviz_test_env
