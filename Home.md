@@ -9,6 +9,7 @@ IFU File Formats
 
 Developers
 * [How to Run Tests](How-to-Run-Tests)
+* [Release Procedures](Release-Procedures)
 
 Some information from the [Trello board](https://trello.com/b/WmEl9LYa/cuebviz-i-ii-iii) now in the wiki
   * [References and Resources](References-and-Resources)
