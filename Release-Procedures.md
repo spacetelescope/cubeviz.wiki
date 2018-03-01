@@ -1,0 +1,1 @@
+This page outlines basic procedures for creating a new release.
