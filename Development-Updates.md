@@ -1,4 +1,4 @@
-Coming soon...
+**Coming soon...**
 
 Sexagesimal Coordinates as default and ability to change them
 Left side bar show by default
