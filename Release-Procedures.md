@@ -4,21 +4,21 @@ Link to [creating a pgp key](http://docs.astropy.org/en/stable/development/relea
 
 ### Releasing a new major version
 
-For the purposes of this tutorial, we will assume that we are releasing version `1.0.0`. We will also assume that there already exists a `stable` branch that represents the most recently released version prior to this one (e.g. `v0.2.1`, or something like that).
+For the purposes of this tutorial, we will assume that we are releasing version `1.0.0`. We will also assume that there already exists a `stable` branch that represents the most recently released version prior to this one (e.g. `0.2.1`, or something like that).
 
 1. From tip of `master`, create a new branch for the 1.0 release series:
 
-`$ git checkout -b v1.0.x`
+`$ git checkout -b 1.0.x`
 
 2. Tag the release candidate:
 
-`$ git tag -s v1.0.0rc -m "Tagging v1.0.0 release candidate"`
+`$ git tag -s 1.0.0rc -m "Tagging v1.0.0 release candidate"`
 
-3. Push the new `v1.0.x` branch to `spacetelescope/cubeviz` (this step will depend on the way your remotes are named):
+3. Push the new `1.0.x` branch to `spacetelescope/cubeviz` (this step will depend on the way your remotes are named):
 
-`$ git push stsci v1.0.x`
+`$ git push stsci 1.0.x`
 
-4. Create a PR from `v1.0.x` into `stable`. Wait for CI to complete.
+4. Create a PR from `1.0.x` into `stable`. Wait for CI to complete.
 
 5. Once CI passes, merge the PR and update your local version of the `stable` branch:
 
