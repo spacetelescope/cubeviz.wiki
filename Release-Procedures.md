@@ -18,7 +18,7 @@ For the purposes of this tutorial, we will assume that we are releasing version 
 
 `$ git push stsci 1.0.x 1.0.0rc`
 
-4. Create a PR from `1.0.x` into `stable`. Wait for CI to complete Do **NOT** delete the branch once the PR is merged. It will be useful later.
+4. Create a PR from `1.0.x` into `stable`. Wait for CI to complete Do **NOT** delete the `1.0.x` branch once the PR is merged. It will be useful later.
 
 5. Once CI passes, merge the PR and update your local version of the `stable` branch:
 
