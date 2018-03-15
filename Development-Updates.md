@@ -1,10 +1,12 @@
-**0.1.dev604**
+# 0.1.dev604
 
 * Sexagesimal Coordinates as default and ability to change them
 * "Other" Contour rather than "Custom" Contour
 * Left side bar show by default
 * New ROI by default
 * Some other small fixes
+
+*To update to this version*
 
 1. Download the script:
 
