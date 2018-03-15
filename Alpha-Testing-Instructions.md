@@ -22,5 +22,5 @@ $ curl -o cubeviz-dev609.sh https://gist.githubusercontent.com/brechmos-stsci/cc
 
 2. Run the script:
 ```
-sh cubeviz-dev609.sh
+$ sh cubeviz-dev609.sh
 ```
