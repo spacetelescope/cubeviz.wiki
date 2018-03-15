@@ -14,11 +14,11 @@ For the purposes of this tutorial, we will assume that we are releasing version 
 
 `$ git tag -s 1.0.0rc -m "Tagging v1.0.0 release candidate"`
 
-3. Push the new `1.0.x` branch to `spacetelescope/cubeviz` (this step will depend on the way your remotes are named):
+3. Push the new `1.0.x` branch to `spacetelescope/cubeviz` and also the `1.0.0rc` tag (this step will depend on the way your remotes are named):
 
-`$ git push stsci 1.0.x`
+`$ git push stsci 1.0.x 1.0.0rc`
 
-4. Create a PR from `1.0.x` into `stable`. Wait for CI to complete.
+4. Create a PR from `1.0.x` into `stable`. Wait for CI to complete Do **NOT** delete the branch once the PR is merged. It will be useful later.
 
 5. Once CI passes, merge the PR and update your local version of the `stable` branch:
 
@@ -30,7 +30,9 @@ For the purposes of this tutorial, we will assume that we are releasing version 
 
 `$ git commit -a -m "Update version to 1.0.0 in setup.py"`
 
+7. Update the release date corresponding to version 1.0.0 in the change log, and commit the change:
 
+`$ git commit -a -m "Update change log to reflect v1.0.0 release"`
 
 ### Other important things
 * Update `conda-forge` and `astroconda` recipes
