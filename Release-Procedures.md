@@ -8,7 +8,7 @@ For the purposes of this tutorial, we will assume that we are releasing version 
 
 1. From tip of `master`, create a new branch for the 1.0 release series:
 
-`$ git checkout -b 1.0.x`
+`$ git checkout -b 1.0.x master`
 
 2. Tag the release candidate:
 
