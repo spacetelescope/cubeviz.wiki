@@ -26,3 +26,8 @@ $ sh cubeviz-dev609.sh
 ```
 
 Should take 5-7 minutes to update...
+
+3. Activate the environment
+```
+$ source activate test-cubeviz-conda
+```
