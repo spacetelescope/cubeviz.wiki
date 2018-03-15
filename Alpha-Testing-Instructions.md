@@ -24,3 +24,5 @@ $ curl -o cubeviz-dev609.sh https://gist.githubusercontent.com/brechmos-stsci/cc
 ```
 $ sh cubeviz-dev609.sh
 ```
+
+Should take 5-7 minutes to update...
