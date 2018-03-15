@@ -1,10 +1,10 @@
 **0.1.dev604**
 
-Sexagesimal Coordinates as default and ability to change them
-"Other" Contour rather than "Custom" Contour
-Left side bar show by default
-New ROI by default
-Some other small fixes
+* Sexagesimal Coordinates as default and ability to change them
+* "Other" Contour rather than "Custom" Contour
+* Left side bar show by default
+* New ROI by default
+* Some other small fixes
 
 ```
 glue_hash="cc1dc09bff7113ab679a75dd7617456c5f85e005"
