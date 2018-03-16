@@ -1,6 +1,11 @@
-This page outlines basic procedures for creating a new release. It is currently WIP.
+This page outlines basic procedures for creating a new cubeviz release.
+## Preliminaries
 
-Link to [creating a pgp key](http://docs.astropy.org/en/stable/development/releasing.html#key-signing-info) for signing tags and releases. More detail required.
+Several thing should be in place before you begin the release procedure:
+
+1. Create a PyPi account at https://pypi.org/account/register/. Someone will need to add you as either an owner or maintainer of the `cubeviz` project (as of this writing, no such project exists on PyPi, so it will need to be created).
+
+2. Create a PGP key pair if you don't have one already. The [instructions](http://docs.astropy.org/en/stable/development/releasing.html#key-signing-info) provided by Astropy are quite detailed and useful. It is considered good practice to sign both the releases themselves and the tags associated with releases. In order for the tags to be verified by GitHub, you should register your public pgp key here: https://github.com/settings/keys.
 
 ## Releasing a new major or minor version
 
@@ -108,7 +113,9 @@ Hooray, your package is published! That wasn't too terrifying, right? Now there 
 
 4. Push these changes to `stsci/stable` (remote name may vary depending on local setup).
 
-4. Since the last two commits were on stable, `git cherry-pick` these commits back onto master, and push them to `stsci/master` (again, remote name may vary).
+5. Since the last two commits were on stable, `git cherry-pick` these commits back onto master, and push them to `stsci/master` (again, remote name may vary).'
+
+6. Tell all your friends!
 
 ### Addressing bugs while packaging
 
