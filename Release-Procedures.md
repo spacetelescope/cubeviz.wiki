@@ -31,9 +31,11 @@ If we were packaging a minor version release, say 1.2 for example, we would crea
 
 5. Once CI passes, merge the PR and update your local version of the `stable` branch:
 
-`$ git remote update`
-`$ git checkout stable`
-`$ git pull`
+```
+$ git remote update
+$ git checkout stable
+$ git pull
+```
 
 6. Update the version in `setup.py` to reflect the release version of `1.0.0`, and commit the change:
 
@@ -47,8 +49,10 @@ If we were packaging a minor version release, say 1.2 for example, we would crea
 
 1. Create a clean environment for preparing the release. We do this to make sure that our build script does not have any dependencies that we are not aware of:
 
-`$ conda create -n cubeviz-release-1.0.0 python=3.6`
-`$ source activate cubeviz-release-1.0.0`
+```
+$ conda create -n cubeviz-release-1.0.0 python=3.6
+$ source activate cubeviz-release-1.0.0
+```
 
 2. Make sure that `twine` is installed in your environment:
 
@@ -68,8 +72,10 @@ There should now be a new directory in your source tree called `dist` that conta
 
 1. Create a clean environment for testing the package (it's probably safe to use the same environment we created for building the package, but you can create a new environment out of an abundance of caution):
 
-`$ conda create -n cubeviz-release-test python=3.6`
-`$ source activate cubeviz-release-test`
+```
+$ conda create -n cubeviz-release-test python=3.6
+$ source activate cubeviz-release-test
+```
 
 2. Use `pip` to install the package that you just created:
 
