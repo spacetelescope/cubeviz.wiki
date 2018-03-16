@@ -7,6 +7,9 @@ Follow the [installation instructions](https://conda.io/miniconda.html) found on
 
 Note that we have encountered issues with older versions of miniconda, so if you already have it installed, it might be a good idea to update.
 
+# Upcoming release
+* Thicker lines in specviz [specviz/#373](https://github.com/spacetelescope/specviz/pull/373)
+
 # 0.1.dev641
 
 * 2D derived images (collapse cube and moments) will display in the active viewer and not, by default, as an overlay, though overlay is still selectable) [#317](https://github.com/spacetelescope/cubeviz/pull/317)
