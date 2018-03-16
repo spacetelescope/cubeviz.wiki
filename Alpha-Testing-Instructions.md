@@ -27,13 +27,13 @@ Note that we have encountered issues with older versions of miniconda, so if you
 1. Download the script:
 
 ```
-$ wget --no-check-certificate -O cubeviz-dev609.sh https://gist.githubusercontent.com/brechmos-stsci/cc407f7cbaddd3ce5a49aef89af689d3/raw/0551d1bcc0f8a131af5f1f341d0c314fcf1a4698/cubeviz-dev609.sh
+$ wget --no-check-certificate -O cubeviz-dev609.sh https://gist.githubusercontent.com/brechmos-stsci/cc407f7cbaddd3ce5a49aef89af689d3/raw/8f2753bc0c98b8cb07c84b7223e541bd81a9ad98/cubeviz-dev609.sh
 ```
 
 -- or --
 
 ```
-$ curl -o cubeviz-dev609.sh https://gist.githubusercontent.com/brechmos-stsci/cc407f7cbaddd3ce5a49aef89af689d3/raw/0551d1bcc0f8a131af5f1f341d0c314fcf1a4698/cubeviz-dev609.sh
+$ curl -o cubeviz-dev609.sh https://gist.githubusercontent.com/brechmos-stsci/cc407f7cbaddd3ce5a49aef89af689d3/raw/8f2753bc0c98b8cb07c84b7223e541bd81a9ad98/cubeviz-dev609.sh
 ```
 
 2. Run the script:
