@@ -12,6 +12,7 @@ Note that we have encountered issues with older versions of miniconda, so if you
 * 2D derived images (collapse cube and moments) will display in the active viewer and not, by default, as an overlay, though overlay is still selectable) [#317](https://github.com/spacetelescope/cubeviz/pull/317)
 * Display mean and standard deviation of regions [#316](https://github.com/spacetelescope/cubeviz/pull/316)
 * Ability to load SINFONI, and CWI cubes (see [IFU Loader docs](https://confluence.stsci.edu/display/~crjones/Cubeviz+Data+Files)) [#279](https://github.com/spacetelescope/cubeviz/pull/279)
+* Hide the median spectrum in specviz if one or more spatial regions are defined [specviz/#372](https://github.com/spacetelescope/specviz/pull/372)
 
 # 0.1.dev609
 
