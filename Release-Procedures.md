@@ -144,7 +144,7 @@ It is likely that bugs will reported after new features have already been added 
     2. Cherry-pick the commits that fix the bug onto the new branch. Some careful conflict resolution may be required.
     3. Open a PR merging the backport branch into `1.0.x`
 
-If you follow these steps every time that you fix a bug that affects a released version, then creating a bugfix release will be easy. You simply need to tag the release candidate on `1.0.x`, then create a PR from `1.0.x` to `stable`. The rest of the steps, starting at #5 under [Preparing the release branches](Preparing the release branches) should be the same. Just make sure to update the version and change log accordingly.
+If you follow these steps every time that you fix a bug that affects a released version, then creating a bugfix release will be easy. You simply need to tag the release candidate on `1.0.x`, then create a PR from `1.0.x` to `stable`. The rest of the steps, starting at #5 under [Preparing the release branches](Release-Procedures#preparing-the-release-branches) should be the same. Just make sure to update the version and change log accordingly.
 
 ### Releasing for conda
 
