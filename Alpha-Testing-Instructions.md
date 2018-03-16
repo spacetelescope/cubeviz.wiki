@@ -1,3 +1,12 @@
+These instructions are for alpha testers of cubeviz to ensure that they have the latest development version of cubeviz and all of its dependencies.
+
+We will first create a Python environment where we will install Cubeviz and its dependencies. The Python environment is created using a package called Miniconda. So, first you will install Miniconda. Next you will download and run a script that creates a new, isolated Miniconda environment with the development version of Cubeviz and all of its dependencies. You can then activate this environment and run Cubeviz!
+
+# Install Miniconda
+Follow the [installation instructions](https://conda.io/miniconda.html) found on the Miniconda website. When asked whether miniconda should be appended to your system PATH, make sure to select yes.
+
+Note that we have encountered issues with older versions of miniconda, so if you already have it installed, it might be a good idea to update.
+
 # 0.1.dev609
 
 * Sexagesimal Coordinates as default and ability to change them
