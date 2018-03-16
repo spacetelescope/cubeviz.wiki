@@ -13,6 +13,7 @@ Note that we have encountered issues with older versions of miniconda, so if you
 * Display mean and standard deviation of regions [#316](https://github.com/spacetelescope/cubeviz/pull/316)
 * Ability to load SINFONI, and CWI cubes (see [IFU Loader docs](https://confluence.stsci.edu/display/~crjones/Cubeviz+Data+Files)) [#279](https://github.com/spacetelescope/cubeviz/pull/279)
 * Hide the median spectrum in specviz if one or more spatial regions are defined [specviz/#372](https://github.com/spacetelescope/specviz/pull/372)
+* Removed old method of updating [#315](https://github.com/spacetelescope/cubeviz/pull/315)
 
 *To update to this version*
 
