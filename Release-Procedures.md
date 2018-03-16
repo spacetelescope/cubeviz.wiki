@@ -77,7 +77,7 @@ There should now be a new directory in your source tree called `dist` that conta
 
 If installing the package fails, you will need to fix the problems and rebuild the package. See [this section](addressing-bugs-while-packaging) for more information.
 
-3. If the package installs successfully, then run `cubeviz` and perform any tests that will increase confidence in the release. If any bugs are discovered at this point, see [this section](addressing-bugs-while-packaging) for more information. **IMPORTANT**: When performing this step, do **NOT** run `cubeviz` from the source directory. Instead, move to some other directory far away from your `cubeviz` source tree. We want to make sure that the package was properly installed in your environment, and that you are testing the installed version.
+3. If the package installs successfully, then run `cubeviz` and perform any tests that will increase confidence in the release. If any bugs are discovered at this point, see [this section](#Addressing-bugs-while-packaging) for more information. **IMPORTANT**: When performing this step, do **NOT** run `cubeviz` from the source directory. Instead, move to some other directory far away from your `cubeviz` source tree. We want to make sure that the package was properly installed in your environment, and that you are testing the installed version.
 
 ### Releasing the package
 
