@@ -30,7 +30,7 @@ $ curl -o cubeviz-dev641.sh https://gist.githubusercontent.com/brechmos-stsci/e7
 
 2. Run the script:
 ```
-$ sh cubeviz-dev609.sh
+$ sh cubeviz-dev641.sh
 ```
 
 Should take 5-7 minutes to update...
