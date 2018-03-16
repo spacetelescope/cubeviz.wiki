@@ -113,7 +113,7 @@ Hooray, your package is published! That wasn't too terrifying, right? Now there 
 
 4. Push these changes to `stsci/stable` (remote name may vary depending on local setup).
 
-5. Since the last two commits were on stable, `git cherry-pick` these commits back onto master, and push them to `stsci/master` (again, remote name may vary).'
+5. Since the last two commits were on stable, `git cherry-pick` these commits back onto master, and push them to `stsci/master` (again, remote name may vary).
 
 6. Tell all your friends!
 
