@@ -119,6 +119,10 @@ Hooray, your package is published! That wasn't too terrifying, right? Now there 
 
 ### Addressing bugs while packaging
 
+Sometimes while installing the new package, or testing the installed package, bugs are discovered. These will need to be addressed before the package is released. Sometimes the bugs can be fixed with a simple change, which can be committed and pushed directly to the `stable` branch. Keep in mind that any such changes will eventually need to be cherry-picked back onto `master` as well. It may be useful to submit more complicated changes as a PR to the `stable` branch, which will allow CI to run.
+
+Once the changes are incorporated, the procedure should be restarted beginning with the steps under [Creating the package](Release-Procedures#creating-the-package).
+
 ## Preparing a bugfix release
 
 Oh no, someone found a bug in your released package! How could that even be possible?!?
