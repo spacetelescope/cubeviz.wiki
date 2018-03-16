@@ -114,6 +114,21 @@ Hooray, your package is published! That wasn't too terrifying, right? Now there 
 
 ## Preparing a bugfix release
 
+Oh no, someone found a bug in your released package! How could that even be possible?!?
+
+This means that you're going to need to issue a bugfix release for the current version. For this example we'll assume that the last released version was 1.0.0. This means that our bugfix release version will be 1.0.1. The steps for creating a bugfix release are largely the same as those for creating a major or minor version release. The main difference is that the release will be based on an *existing* release branch, rather than a new branch.
+
+It is likely that bugs will reported after new features have already been added to `master`. For example, you might have already introduced several changes to `master` that are intended for release in version 1.1.0 or 2.0.0 before you become aware of a bug in 1.0.0. When you prepare the bugfix release, you do **NOT** want to introduce features that are intended for a future release. The best way to manage this is by backporting relevant bug fixes directly to an existing release branch. The following scenario will illustrate:
+
+1. A bug is reported by a user of the released 1.0.0 package.
+2. You create a branch that fixes the bug and you open a PR against `master`. This fixes the bug for all future releases.
+3. You also need to fix the bug for version 1.0.1. In this author's humble opinion, the best way to do this is to follow these steps:
+    1. Create a separate branch based on the current release branch: `$ git checkout -b bugfix-backport 1.0.x`
+    2. Cherry-pick the commits that fix the bug onto the new branch. Some careful conflict resolution may be required.
+    3. Open a PR merging the backport branch into `1.0.x`
+
+If you follow these steps every time that you fix a bug that affects a released version, then creating a bugfix release will be easy. You simply need to tag the release candidate on `1.0.x`, then create a PR from `1.0.x` to `stable`. The rest of the steps, starting at #5 under [Preparing the release branches](Preparing the release branches) should be the same. Just make sure to update the version and change log accordingly.
+
 ### Releasing for conda
 
 Once the package has been released to PyPi, it is time to update the relevant conda recipes. At the very least this will include `astroconda`, but it may also include `conda-forge`.
