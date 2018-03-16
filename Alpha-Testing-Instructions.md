@@ -7,12 +7,38 @@ Follow the [installation instructions](https://conda.io/miniconda.html) found on
 
 Note that we have encountered issues with older versions of miniconda, so if you already have it installed, it might be a good idea to update.
 
-# Next version coming soon
+# 0.1.dev641
 
 * 2D derived images (collapse cube and moments) will display in the active viewer and not, by default, as an overlay, though overlay is still selectable) [#317](https://github.com/spacetelescope/cubeviz/pull/317)
 * Display mean and standard deviation of regions [#316](https://github.com/spacetelescope/cubeviz/pull/316)
 * Ability to load SINFONI, and CWI cubes (see [IFU Loader docs](https://confluence.stsci.edu/display/~crjones/Cubeviz+Data+Files)) [#279](https://github.com/spacetelescope/cubeviz/pull/279)
 * Hide the median spectrum in specviz if one or more spatial regions are defined [specviz/#372](https://github.com/spacetelescope/specviz/pull/372)
+
+*To update to this version*
+
+1. Download the script:
+
+```
+$ wget --no-check-certificate -O cubeviz-dev641.sh https://gist.githubusercontent.com/brechmos-stsci/e7fb8389e4bc9e53479425895195aa0c/raw/d0efed865bc4d380069493201199d4d8f817fd54/cubeviz-dev641.sh
+```
+
+-- or --
+
+```
+$ curl -o cubeviz-dev641.sh https://gist.githubusercontent.com/brechmos-stsci/e7fb8389e4bc9e53479425895195aa0c/raw/d0efed865bc4d380069493201199d4d8f817fd54/cubeviz-dev641.sh
+```
+
+2. Run the script:
+```
+$ sh cubeviz-dev609.sh
+```
+
+Should take 5-7 minutes to update...
+
+3. Activate the environment
+```
+$ source activate test-cubeviz-conda
+```
 
 # 0.1.dev609
 
