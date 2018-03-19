@@ -45,6 +45,11 @@ Should take 5-7 minutes to update...
 $ source activate test-cubeviz-conda
 ```
 
+4. Run cubeviz
+```
+$ cubeviz
+```
+
 # 0.1.dev609
 
 * Sexagesimal Coordinates as default and ability to change them
@@ -77,4 +82,9 @@ Should take 5-7 minutes to update...
 3. Activate the environment
 ```
 $ source activate test-cubeviz-conda
+```
+
+4. Run cubeviz
+```
+$ cubeviz
 ```
