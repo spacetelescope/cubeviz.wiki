@@ -9,6 +9,7 @@ Note that we have encountered issues with older versions of miniconda, so if you
 
 # Upcoming release
 * Thicker lines in specviz [specviz/#373](https://github.com/spacetelescope/specviz/pull/373)
+* 2D components auto show in 1st viewer (not active viewer) [#322](https://github.com/spacetelescope/cubeviz/pull/322)
 
 # 0.1.dev641
 
