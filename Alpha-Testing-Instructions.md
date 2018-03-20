@@ -12,6 +12,7 @@ Note that we have encountered issues with older versions of miniconda, so if you
 * 2D components auto show in 1st viewer (not active viewer) [#322](https://github.com/spacetelescope/cubeviz/pull/322)
 * Fitting of spectral components [specviz/#375](https://github.com/spacetelescope/specviz/pull/375)
 * Better error message if input fits file not found [#332](https://github.com/spacetelescope/cubeviz/pull/332)
+* New cubeviz logo [#333](https://github.com/spacetelescope/cubeviz/pull/333)
 
 # 0.1.dev641
 
