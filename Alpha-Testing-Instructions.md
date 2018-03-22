@@ -13,6 +13,7 @@ Note that we have encountered issues with older versions of miniconda, so if you
 * Fitting of spectral components [specviz/#375](https://github.com/spacetelescope/specviz/pull/375)
 * Better error message if input fits file not found [#332](https://github.com/spacetelescope/cubeviz/pull/332)
 * New cubeviz logo [#333](https://github.com/spacetelescope/cubeviz/pull/333)
+* Redshift from cubeviz [#331](https://github.com/spacetelescope/cubeviz/pull/331)
 
 # 0.1.dev641
 
