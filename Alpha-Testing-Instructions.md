@@ -14,6 +14,7 @@ Note that we have encountered issues with older versions of miniconda, so if you
 * Better error message if input fits file not found [#332](https://github.com/spacetelescope/cubeviz/pull/332)
 * New cubeviz logo [#333](https://github.com/spacetelescope/cubeviz/pull/333)
 * Redshift from cubeviz [#331](https://github.com/spacetelescope/cubeviz/pull/331)
+* Hover flux values [#335](https://github.com/spacetelescope/cubeviz/pull/335)
 
 # 0.1.dev641
 
