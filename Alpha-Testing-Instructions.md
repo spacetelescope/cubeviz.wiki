@@ -7,7 +7,7 @@ Follow the [installation instructions](https://conda.io/miniconda.html) found on
 
 Note that we have encountered issues with older versions of miniconda, so if you already have it installed, it might be a good idea to update.
 
-# Upcoming release
+# 0.1.dev708
 * Thicker lines in specviz [specviz/#373](https://github.com/spacetelescope/specviz/pull/373)
 * 2D components auto show in 1st viewer (not active viewer) [#322](https://github.com/spacetelescope/cubeviz/pull/322)
 * Fitting of spectral components [specviz/#375](https://github.com/spacetelescope/specviz/pull/375)
@@ -16,6 +16,37 @@ Note that we have encountered issues with older versions of miniconda, so if you
 * Redshift from cubeviz [#331](https://github.com/spacetelescope/cubeviz/pull/331)
 * Hover flux values [#335](https://github.com/spacetelescope/cubeviz/pull/335)
 * Cube smoothing units information [#336](https://github.com/spacetelescope/cubeviz/pull/336)
+
+*To update to this version*
+
+1. Download the script:
+
+```
+$ wget --no-check-certificate -O cubeviz-dev641.sh https://gist.githubusercontent.com/brechmos-stsci/bf44ae998b278aaa79c9e9e1726b8b0d/raw/8fd6937931eae30764e6ef4ea3e6241741ca581b/cubeviz-dev708.sh
+```
+
+-- or --
+
+```
+$ curl -o cubeviz-dev641.sh https://gist.githubusercontent.com/brechmos-stsci/bf44ae998b278aaa79c9e9e1726b8b0d/raw/8fd6937931eae30764e6ef4ea3e6241741ca581b/cubeviz-dev708.sh
+```
+
+2. Run the script:
+```
+$ sh cubeviz-dev708.sh
+```
+
+Should take 5-7 minutes to update...
+
+3. Activate the environment
+```
+$ source activate test-cubeviz-conda
+```
+
+4. Run cubeviz
+```
+$ cubeviz
+```
 
 # 0.1.dev641
 
