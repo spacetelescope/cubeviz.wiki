@@ -15,6 +15,7 @@ Note that we have encountered issues with older versions of miniconda, so if you
 * New cubeviz logo [#333](https://github.com/spacetelescope/cubeviz/pull/333)
 * Redshift from cubeviz [#331](https://github.com/spacetelescope/cubeviz/pull/331)
 * Hover flux values [#335](https://github.com/spacetelescope/cubeviz/pull/335)
+* Cube smoothing units information [#336](https://github.com/spacetelescope/cubeviz/pull/336)
 
 # 0.1.dev641
 
