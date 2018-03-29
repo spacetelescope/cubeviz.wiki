@@ -7,6 +7,10 @@ Follow the [installation instructions](https://conda.io/miniconda.html) found on
 
 Note that we have encountered issues with older versions of miniconda, so if you already have it installed, it might be a good idea to update.
 
+# Upcoming Release
+* Major backend re-working + fix for units passing to specviz [#343](https://github.com/spacetelescope/cubeviz/pull/343)
+
+
 # 0.1.dev708
 * Thicker lines in specviz [specviz/#373](https://github.com/spacetelescope/specviz/pull/373)
 * 2D components auto show in 1st viewer (not active viewer) [#322](https://github.com/spacetelescope/cubeviz/pull/322)
