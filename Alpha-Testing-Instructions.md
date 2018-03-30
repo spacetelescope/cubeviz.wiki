@@ -9,7 +9,7 @@ Note that we have encountered issues with older versions of miniconda, so if you
 
 # Upcoming Release
 * Major backend re-working + fix for units passing to specviz [#343](https://github.com/spacetelescope/cubeviz/pull/343)
-
+* Flux unit change-ability [#339](https://github.com/spacetelescope/cubeviz/pull/339)
 
 # 0.1.dev708
 * Thicker lines in specviz [specviz/#373](https://github.com/spacetelescope/specviz/pull/373)
