@@ -37,7 +37,7 @@ $ git checkout stable
 $ git pull
 ```
 
-6. Update the version in `setup.py` to reflect the release version of `1.0.0`, and commit the change:
+6. Update the version in `setup.cfg` to reflect the release version of `1.0.0`, and commit the change:
 
 `$ git commit -a -m "Update version to 1.0.0 in setup.py"`
 
