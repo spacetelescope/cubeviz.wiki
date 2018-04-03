@@ -39,7 +39,7 @@ $ git pull
 
 6. Update the version in `setup.cfg` to reflect the release version of `1.0.0`, and commit the change:
 
-`$ git commit -a -m "Update version to 1.0.0 in setup.py"`
+`$ git commit -a -m "Update version to 1.0.0 in setup.cfg"`
 
 7. Update the release date corresponding to version 1.0.0 in the change log, and commit the change:
 
