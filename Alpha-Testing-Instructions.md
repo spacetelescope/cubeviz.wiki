@@ -14,6 +14,7 @@ Note that we have encountered issues with older versions of miniconda, so if you
 * Glue arithmetic GUI re-worked [glue/#1637](https://github.com/glue-viz/glue/pull/1637)
 * Fix specviz broken spectral smoothing [specviz/#384](https://github.com/spacetelescope/specviz/pull/384)
 * Add median stats for regions [#362](https://github.com/spacetelescope/cubeviz/pull/362)
+* Also includes some smaller fixes.
 
 # 0.1.dev708
 * Thicker lines in specviz [specviz/#373](https://github.com/spacetelescope/specviz/pull/373)
