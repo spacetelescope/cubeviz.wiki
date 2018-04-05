@@ -7,6 +7,9 @@ Follow the [installation instructions](https://conda.io/miniconda.html) found on
 
 Note that we have encountered issues with older versions of miniconda, so if you already have it installed, it might be a good idea to update.
 
+# Next Release
+* Added description to specviz spectral smoothing [#365](https://github.com/spacetelescope/cubeviz/pull/365)
+
 # 0.1.dev809
 * Major backend re-working + fix for units passing to specviz [#343](https://github.com/spacetelescope/cubeviz/pull/343)
 * Flux unit change-ability [#339](https://github.com/spacetelescope/cubeviz/pull/339)
