@@ -7,7 +7,7 @@ Follow the [installation instructions](https://conda.io/miniconda.html) found on
 
 Note that we have encountered issues with older versions of miniconda, so if you already have it installed, it might be a good idea to update.
 
-# 0.1.dev812
+# 0.1.dev809
 * Major backend re-working + fix for units passing to specviz [#343](https://github.com/spacetelescope/cubeviz/pull/343)
 * Flux unit change-ability [#339](https://github.com/spacetelescope/cubeviz/pull/339)
 * Export GUI re-worked [glue/#1636](https://github.com/glue-viz/glue/pull/1636)
@@ -21,18 +21,18 @@ Note that we have encountered issues with older versions of miniconda, so if you
 1. Download the script:
 
 ```
-$ wget --no-check-certificate -O cubeviz-dev812.sh https://gist.githubusercontent.com/brechmos-stsci/750b178f2bfb6274654a3164999d02bf/raw/89d296e923a5431fdd230b127202a1b28d02a7dd/cubeviz-dev812.sh
+$ wget --no-check-certificate -O cubeviz-dev809.sh https://gist.githubusercontent.com/brechmos-stsci/750b178f2bfb6274654a3164999d02bf/raw/9ca1c76ff470d1176ea1cdbbefae330230feb48f/cubeviz-dev809.sh
 ```
 
 -- or --
 
 ```
-$ curl -o cubeviz-dev812.sh https://gist.githubusercontent.com/brechmos-stsci/750b178f2bfb6274654a3164999d02bf/raw/89d296e923a5431fdd230b127202a1b28d02a7dd/cubeviz-dev812.sh
+$ curl -o cubeviz-dev809.sh https://gist.githubusercontent.com/brechmos-stsci/750b178f2bfb6274654a3164999d02bf/raw/9ca1c76ff470d1176ea1cdbbefae330230feb48f/cubeviz-dev809.sh
 ```
 
 2. Run the script:
 ```
-$ sh cubeviz-dev812.sh
+$ sh cubeviz-dev809.sh
 ```
 
 Should take 5-7 minutes to update...
