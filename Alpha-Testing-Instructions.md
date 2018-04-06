@@ -9,6 +9,7 @@ Note that we have encountered issues with older versions of miniconda, so if you
 
 # Next Release
 * Added description to specviz spectral smoothing [#365](https://github.com/spacetelescope/cubeviz/pull/365)
+* Viewer UI minor changes [#369](https://github.com/spacetelescope/cubeviz/pull/369)
 
 # 0.1.dev809
 * Major backend re-working + fix for units passing to specviz [#343](https://github.com/spacetelescope/cubeviz/pull/343)
