@@ -12,8 +12,8 @@ Note that we have encountered issues with older versions of miniconda, so if you
 * Viewer UI minor changes [#369](https://github.com/spacetelescope/cubeviz/pull/369)
 * Fix for loading data from three separate files [#377](https://github.com/spacetelescope/cubeviz/pull/377)
 * Prevent multiple moment maps created that are exactly the same [#366](https://github.com/spacetelescope/cubeviz/pull/366)
-
-**Next release delayed to probably Tuesday April 10**
+* Scrub cubes as they load so most will now load [#374](https://github.com/spacetelescope/cubeviz/pull/374)
+* Collapse cube reworked [#368](https://github.com/spacetelescope/cubeviz/pull/368)
 
 # 0.1.dev809
 * Major backend re-working + fix for units passing to specviz [#343](https://github.com/spacetelescope/cubeviz/pull/343)
