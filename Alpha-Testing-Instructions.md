@@ -7,13 +7,44 @@ Follow the [installation instructions](https://conda.io/miniconda.html) found on
 
 Note that we have encountered issues with older versions of miniconda, so if you already have it installed, it might be a good idea to update.
 
-# Next Release
+# 0.1.dev914
 * Added description to specviz spectral smoothing [#365](https://github.com/spacetelescope/cubeviz/pull/365)
 * Viewer UI minor changes [#369](https://github.com/spacetelescope/cubeviz/pull/369)
 * Fix for loading data from three separate files [#377](https://github.com/spacetelescope/cubeviz/pull/377)
 * Prevent multiple moment maps created that are exactly the same [#366](https://github.com/spacetelescope/cubeviz/pull/366)
 * Scrub cubes as they load so most will now load [#374](https://github.com/spacetelescope/cubeviz/pull/374)
 * Collapse cube reworked [#368](https://github.com/spacetelescope/cubeviz/pull/368)
+
+*To update to this version*
+
+1. Download the script:
+
+```
+$ wget --no-check-certificate -O cubeviz-dev914.sh https://gist.githubusercontent.com/brechmos-stsci/dd96962921018f0abbf15063e3e5b391/raw/f41a8c31a1eac6f8fdf3da7cbfa62760a45bf164/cubeviz-dev914.sh
+```
+
+-- or --
+
+```
+$ curl -o cubeviz-dev914.sh https://gist.githubusercontent.com/brechmos-stsci/dd96962921018f0abbf15063e3e5b391/raw/f41a8c31a1eac6f8fdf3da7cbfa62760a45bf164/cubeviz-dev914.sh
+```
+
+2. Run the script:
+```
+$ sh cubeviz-dev914.sh
+```
+
+Should take 5-7 minutes to update...
+
+3. Activate the environment
+```
+$ source activate test-cubeviz-conda
+```
+
+4. Run cubeviz
+```
+$ cubeviz
+```
 
 # 0.1.dev809
 * Major backend re-working + fix for units passing to specviz [#343](https://github.com/spacetelescope/cubeviz/pull/343)
