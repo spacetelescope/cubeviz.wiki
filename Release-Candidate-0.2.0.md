@@ -15,7 +15,7 @@ If you have a conda environment you are going to install cubeviz into then you c
 $ source activate <environment name>
 ```
 
-For the &lt;environment name&gt; above you can use almost anything, for example `cubeviz-rc`.  So the source activate would be `source activate cubeviz-rc`
+For the `<environment name>` above you can use almost anything, for example `cubeviz-rc`.  So the source activate would be `source activate cubeviz-rc`
 
 Once you are in an environment you can install cubeviz using:
 
