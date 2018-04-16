@@ -27,3 +27,15 @@ $ conda install -c http://ssb.stsci.edu/astroconda cubeviz
 
 You can download an example cube here: [MaNGA Cube](https://data.sdss.org/sas/dr13/manga/spectro/redux/v1_5_4/7495/stack/manga-7495-12704-LOGCUBE.fits.gz).
 It is from the [MaNGA Galaxy survey](http://www.sdss.org/surveys/manga/).
+
+# Uninstalling 
+First deactivate your environment
+```
+$ source deactivate
+```
+
+Then remove the CubeViz environment as follows
+
+```
+$ conda env remove -n <environment name>
+```
