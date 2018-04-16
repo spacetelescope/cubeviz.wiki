@@ -23,6 +23,19 @@ Once you are in an environment you can install cubeviz using:
 $ conda install -c http://ssb.stsci.edu/astroconda cubeviz
 ```
 
+# Running CubeViz
+
+You can start CubeViz and use the GUI to import your data. To start CubeViz run:
+```
+$ cubeviz
+```
+
+Or you can simply call CubeViz and pass your data as parameter as follows 
+
+```
+$ cubeviz ~/path/to/local/data.fits.gz
+```
+
 # Test Data
 
 You can download an example cube here: [MaNGA Cube](https://data.sdss.org/sas/dr13/manga/spectro/redux/v1_5_4/7495/stack/manga-7495-12704-LOGCUBE.fits.gz).
