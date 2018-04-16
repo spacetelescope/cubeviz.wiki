@@ -5,7 +5,7 @@ Note that we have encountered issues with older versions of miniconda, so if you
 
 # Installation
 
-Once you have miniconda installed you can install the cubeviz package. You can do this in any directory on your computer since it will automatically be installed in a specific location.  To do this you will need to be in a conda environment.  If you do not have a conda environment, you can create one using:
+Once you have miniconda installed you can install the cubeviz package. You can do this in any directory on your computer since it will automatically be installed in your conda folder.  To do this you will need to be in a conda environment.  If you do not have a conda environment, you can create one using:
 ```
 $ conda create -n <environment name> python=3.6
 ```
