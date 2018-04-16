@@ -5,7 +5,7 @@ Note that we have encountered issues with older versions of miniconda, so if you
 
 # Installation
 
-Once you have miniconda installed you can install the cubeviz package. To do this you will need to be in a conda environment.  If you do not have a conda environment, you can create one using:
+Once you have miniconda installed you can install the cubeviz package. You can do this in any directory on your computer since it will automatically be installed in a specific location.  To do this you will need to be in a conda environment.  If you do not have a conda environment, you can create one using:
 ```
 $ conda create -n <environment name> python=3.6
 ```
@@ -25,4 +25,5 @@ $ conda install -c http://ssb.stsci.edu/astroconda cubeviz
 
 # Test Data
 
-You can download an example cube here: [Manga Cube](https://data.sdss.org/sas/dr13/manga/spectro/redux/v1_5_4/7495/stack/manga-7495-12704-LOGCUBE.fits.gz).
+You can download an example cube here: [MaNGA Cube](https://data.sdss.org/sas/dr13/manga/spectro/redux/v1_5_4/7495/stack/manga-7495-12704-LOGCUBE.fits.gz).
+It is from the (MaNGA Galaxy survey) [http://www.sdss.org/surveys/manga/].
