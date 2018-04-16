@@ -1,6 +1,6 @@
 Welcome to the cube-tools wiki!
 
-[0.2.0RC](Release Candidate 0.2.0)
+[0.2.0RC](Release-Candidate-0.2.0)
 
 Some fun stuff to do with these tools are
 * [Demos](demos)
