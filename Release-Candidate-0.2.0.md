@@ -5,6 +5,20 @@ Note that we have encountered issues with older versions of miniconda, so if you
 
 # Installation
 
+Once you have miniconda installed you can install the cubeviz package. To do this you will need to be in a conda environment.  If you do not have a conda environment, you can create one using:
+```
+$ conda env create -n <environment name> python=3.6
+```
+
+If you have a conda environment you are going to install cubeviz into then you can activate your environment as:
+```
+$ source activate <environment name>
+```
+
+For the <environment name> above you can use almost anything, for example `cubeviz-rc`.  So the source activate would be `source activate cubeviz-rc`
+
+Once you are in an environment you can install cubeviz using:
+
 ```
 $ conda install -c http://ssb.stsci.edu/astroconda cubeviz
 ```
