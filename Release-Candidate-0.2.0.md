@@ -1,3 +1,8 @@
+# Install Miniconda
+Follow the [installation instructions](https://conda.io/miniconda.html) found on the Miniconda website. When asked whether miniconda should be appended to your system PATH, make sure to select yes.
+
+Note that we have encountered issues with older versions of miniconda, so if you already have it installed, it might be a good idea to update.
+
 ### Installation
 
 ```
