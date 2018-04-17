@@ -28,20 +28,11 @@ $ sh cubeviz-rc1.sh
 
 Should take 5-7 minutes to update...
 
-3. Activate the environment
-```
-$ source activate cubeviz-rc1
-```
-
-4. Run cubeviz
-```
-$ cubeviz
-```
-
 # Running CubeViz
 
 You can start CubeViz and use the GUI to import your data. To start CubeViz run:
 ```
+$ source activate cubeviz-rc1
 $ cubeviz
 ```
 
