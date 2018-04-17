@@ -56,5 +56,5 @@ $ source deactivate
 Then remove the CubeViz environment as follows
 
 ```
-$ conda env remove -n <environment name>
+$ conda env remove -n cubeviz-rc1
 ```
