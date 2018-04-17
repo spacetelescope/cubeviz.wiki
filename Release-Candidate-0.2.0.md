@@ -5,22 +5,37 @@ Note that we have encountered issues with older versions of miniconda, so if you
 
 # Installation
 
-Once you have miniconda installed you can install the cubeviz package. You can do this in any directory on your computer since it will automatically be installed in your conda folder.  To do this you will need to be in a conda environment.  If you do not have a conda environment, you can create one using:
-```
-$ conda create -n <environment name> python=3.6
-```
+Once you have miniconda installed you can install the cubeviz package. You can do this in any directory on your computer since it will automatically be installed in your conda folder.  
 
-If you have a conda environment you are going to install cubeviz into then you can activate your environment as:
-```
-$ source activate <environment name>
-```
-
-For the `<environment name>` above you can use almost anything, for example `cubeviz-rc`.  So the source activate would be `source activate cubeviz-rc`
-
-Once you are in an environment you can install cubeviz using:
+1. Download the script:
 
 ```
-$ conda install -c http://ssb.stsci.edu/astroconda cubeviz
+$ wget --no-check-certificate -O cubeviz-rc1.sh https://gist.githubusercontent.com/brechmos-stsci/604cc2a5a5fb679e9facaaa1450a5663/raw/02c0a1d36d44a4256d9aa38273885d2b8f65ec99/cubeviz-rc1.sh
+
+```
+
+-- or --
+
+```
+$ curl -o cubeviz-rc1.sh https://gist.githubusercontent.com/brechmos-stsci/604cc2a5a5fb679e9facaaa1450a5663/raw/02c0a1d36d44a4256d9aa38273885d2b8f65ec99/cubeviz-rc1.sh
+
+```
+
+2. Run the script:
+```
+$ sh cubeviz-rc1.sh
+```
+
+Should take 5-7 minutes to update...
+
+3. Activate the environment
+```
+$ source activate cubeviz-rc1
+```
+
+4. Run cubeviz
+```
+$ cubeviz
 ```
 
 # Running CubeViz
