@@ -7,6 +7,44 @@ Follow the [installation instructions](https://conda.io/miniconda.html) found on
 
 Note that we have encountered issues with older versions of miniconda, so if you already have it installed, it might be a good idea to update.
 
+
+# 0.2.0rc1
+* Everything up to this point
+* Stats on slice and regions
+
+*To update to this version*
+
+1. Download the script:
+
+```
+$ wget --no-check-certificate -O cubeviz-rc1.sh https://gist.githubusercontent.com/brechmos-stsci/604cc2a5a5fb679e9facaaa1450a5663/raw/02c0a1d36d44a4256d9aa38273885d2b8f65ec99/cubeviz-rc1.sh
+
+```
+
+-- or --
+
+```
+$ curl -o cubeviz-rc1.sh https://gist.githubusercontent.com/brechmos-stsci/604cc2a5a5fb679e9facaaa1450a5663/raw/02c0a1d36d44a4256d9aa38273885d2b8f65ec99/cubeviz-rc1.sh
+
+```
+
+2. Run the script:
+```
+$ sh cubeviz-rc1.sh
+```
+
+Should take 5-7 minutes to update...
+
+3. Activate the environment
+```
+$ source activate cubeviz-rc1
+```
+
+4. Run cubeviz
+```
+$ cubeviz
+```
+
 # 0.1.dev914
 * Added description to specviz spectral smoothing [#365](https://github.com/spacetelescope/cubeviz/pull/365)
 * Viewer UI minor changes [#369](https://github.com/spacetelescope/cubeviz/pull/369)
