@@ -6,6 +6,19 @@ To access the CubevizImageViewer:
 
 `CubeVizLayout.<NameOfView>._widget`
 
+for toolbar:
+```
+         if self.contour_component is None:
+            # Edit toolbar menu to check the off option
+            menu = self.toolbar.actions['cubeviz:contour'].menu()
+            actions = menu.actions()
+            for action in actions:
+                if 'Off' == action.text():
+                    action.setChecked(True)
+                    break
+            self.remove_contour()
+```
+
 ### List of useful commands:
 
 Install dev Version of CubeViz:
