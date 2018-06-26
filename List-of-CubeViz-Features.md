@@ -7,7 +7,7 @@
 * Flux unit conversion.
 * Wavelength unit conversion.
 * Spaxel value tooltip.
-* RA-Dec in degrees or sexagesimal.
+* RA-Dec readout, in degrees or sexagesimal.
 * Display 2D images as overlays.
 * Save current plot.
 ## SpecViz spectral viewer features:
