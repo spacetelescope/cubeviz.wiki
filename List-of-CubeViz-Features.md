@@ -19,6 +19,7 @@
 * Model Fitting.
 * Export spectra to fits files.
 * Spectral arithmetic.
+* Collapse cube over spectral regino
 ## Data processing:
 * Spatial smoothing.
 * Collapsing the cube.
@@ -29,5 +30,4 @@
 * Export modified cube. 
 * Customizable plugins.
 * Ipython terminal with direct access to data.
-
 
