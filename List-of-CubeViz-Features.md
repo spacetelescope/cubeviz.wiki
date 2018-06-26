@@ -19,7 +19,7 @@
 * Model Fitting.
 * Export spectra to fits files.
 * Spectral arithmetic.
-* Collapse cube over spectral regino
+* Collapse cube over spectral region.
 ## Data processing:
 * Spatial smoothing.
 * Collapsing the cube.
