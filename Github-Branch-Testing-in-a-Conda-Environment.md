@@ -1,0 +1,46 @@
+In order to setup a conda environment to have `cubeviz`, `specviz` and `specutils` installed from the master branch follow the instructions below. This will be useful to test PR's merged the same day (don't need to wait for an overnight build).
+
+## One Time Conda Environment Setup
+
+Run the following commands the first time in order to setup the conda environment and to do the initial install of cubeviz, specviz and specutils from their master branches.
+
+```
+$ conda create -n cubeviz-master python=3.6 pyqt 
+$ source activate cubeviz-master
+$ pip install --upgrade git+https://github.com/astropy/specutils 
+$ pip install --upgrade git+https://github.com/spacetelescope/specviz 
+$ pip install --upgrade git+https://github.com/spacetelescope/cubeviz 
+```
+
+## Regular Upgrade To Conda Environment
+
+To upgrade your conda environment, created above, to remain current with `specviz` and `specutils` master, the following can be run:
+
+```
+$ source activate cubeviz-master
+$ pip install --upgrade git+https://github.com/astropy/specutils 
+$ pip install --upgrade git+https://github.com/spacetelescope/specviz 
+$ pip install --upgrade git+https://github.com/spacetelescope/cubeviz 
+```
+
+Now you can run `cubeviz` and it will be based on GitHub master from `cubeviz`, `specviz` and `specutils`.
+
+## Install CubeViz From a Branch
+
+To install `cubeviz` from a branch that is not master one can do:
+```
+$ pip install --upgrade git+https://github.com/<github_user>/cubeviz@<branch_name>
+```
+
+for example to install the `master` branch from `nmearl`'s repo one can do:
+```
+$ pip install --upgrade git+https://github.com/nmearl/specviz@master
+$ pip install --upgrade git+https://github.com/nmearl/cubeviz@master
+```
+
+To find the branch information go to the PR and look for the line that is like:
+```
+nmearl wants to merge 4 commits into spacetelescope:master from nmearl:master
+```
+
+It is the last part of this that is needed as that shows the github user and the branch name.
