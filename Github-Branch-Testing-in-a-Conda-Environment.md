@@ -47,3 +47,13 @@ nmearl wants to merge 4 commits into spacetelescope:master from nmearl:fix-bug
 ```
 
 It is the last part of this that is needed as that shows the github user and the branch name.
+
+## Install CubeViz / Specviz For Integration Testing
+
+Use the following two lines if you want to test the current Cubeviz/Specviz integration.
+
+```
+$ pip install --upgrade git+https://github.com/nmearl/cubeviz@master
+$ pip install --upgrade git+https://github.com/nmearl/specviz@master
+```
+
