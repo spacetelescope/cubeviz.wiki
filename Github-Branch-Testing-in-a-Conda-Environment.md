@@ -1,4 +1,4 @@
-**This should work, but there are many dependency issues that difficult to follow in these fast moving changes**
+**This should work, but there are many dependency issues that are difficult to follow in these fast moving changes**
 
 
 In order to setup a conda environment to have `cubeviz`, `specviz` and `specutils` installed from the master branch follow the instructions below. This will be useful to test PR's merged the same day (don't need to wait for an overnight build).
@@ -28,22 +28,22 @@ $ pip install --upgrade git+https://github.com/astropy/specutils
 
 Now you can run `cubeviz` and it will be based on GitHub master from `cubeviz`, `specviz` and `specutils`.
 
-## Install CubeViz From a Branch
+## Install CubeViz From a Branch (useful for testing PRs)
 
-To install `cubeviz` from a branch that is not master one can do:
+To install `cubeviz` from a branch that is not master from a user's fork one can do:
 ```
 $ pip install --upgrade git+https://github.com/<github_user>/cubeviz@<branch_name>
 ```
 
-for example to install the `master` branch from `nmearl`'s repo one can do:
+for example to install the `fix-bug` branch from `nmearl`'s repo one can do:
 ```
-$ pip install --upgrade git+https://github.com/nmearl/cubeviz@master
-$ pip install --upgrade git+https://github.com/nmearl/specviz@master
+$ pip install --upgrade git+https://github.com/nmearl/cubeviz@fix-bug
+$ pip install --upgrade git+https://github.com/nmearl/specviz@fix-bug
 ```
 
 To find the branch information go to the PR and look for the line that is like:
 ```
-nmearl wants to merge 4 commits into spacetelescope:master from nmearl:master
+nmearl wants to merge 4 commits into spacetelescope:master from nmearl:fix-bug
 ```
 
 It is the last part of this that is needed as that shows the github user and the branch name.
