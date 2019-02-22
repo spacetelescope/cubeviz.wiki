@@ -8,7 +8,7 @@ In order to setup a conda environment to have `cubeviz`, `specviz` and `specutil
 Run the following commands the first time in order to setup the conda environment and to do the initial install of cubeviz, specviz and specutils from their master branches.
 
 ```
-$ conda create -n cubeviz-master python=3.6 numpy
+$ conda create -n cubeviz-master python=3.6 numpy matplotlib
 $ source activate cubeviz-master
 $ pip install --upgrade git+https://github.com/spacetelescope/cubeviz 
 $ pip install --upgrade git+https://github.com/spacetelescope/specviz 
