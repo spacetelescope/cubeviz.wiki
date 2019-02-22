@@ -24,9 +24,9 @@ To upgrade your conda environment, created above, to remain current with `specvi
 
 ```
 $ source activate cubeviz-master
-$ pip install --upgrade git+https://github.com/astropy/specutils 
-$ pip install --upgrade git+https://github.com/spacetelescope/specviz 
 $ pip install --upgrade git+https://github.com/spacetelescope/cubeviz 
+$ pip install --upgrade git+https://github.com/spacetelescope/specviz 
+$ pip install --upgrade git+https://github.com/astropy/specutils 
 ```
 
 Now you can run `cubeviz` and it will be based on GitHub master from `cubeviz`, `specviz` and `specutils`.
@@ -40,8 +40,8 @@ $ pip install --upgrade git+https://github.com/<github_user>/cubeviz@<branch_nam
 
 for example to install the `master` branch from `nmearl`'s repo one can do:
 ```
-$ pip install --upgrade git+https://github.com/nmearl/specviz@master
 $ pip install --upgrade git+https://github.com/nmearl/cubeviz@master
+$ pip install --upgrade git+https://github.com/nmearl/specviz@master
 ```
 
 To find the branch information go to the PR and look for the line that is like:
