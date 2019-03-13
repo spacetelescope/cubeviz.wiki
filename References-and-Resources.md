@@ -1,3 +1,5 @@
+This page has some other tools that are similar or complementary to CubeViz.
+
 ## 3D Barolo
 http://adsabs.harvard.edu/abs/2015MNRAS.451.3021D
 Looks interesting. Have to look into this.
@@ -33,20 +35,6 @@ http://spectral-cube.readthedocs.org/en/latest/
 ## Specview/Glue integration discussion
 https://github.com/glue-viz/glue/pull/619/files
 https://docs.google.com/document/d/1ZvPe4r5dCITLlTZz-Xoh40kh-xDBLYhW9oxoYtEJL2E/edit
-
-## Glue menubar plugins
-To follow up on yesterday's discussion, the developer version of glue
-now supports menubar plugins:
-http://www.glueviz.org/en/latest/python_guide/customization.html#custom-menubar-tools
-(see also pull request here: glue-viz/glue: Pull Request 644)
-and here is an example of one that can be used to reorder categorical
-component labels:
-
-glue-viz/glue-experimental-plugins: Pull Request 5
-(though not yet fully functional)
-Let me know if you have any questions about this!
-Cheers,
-Tom
 
 ## Kubviz
 http://www.mpe.mpg.de/~dwilman/kubeviz/Welcome.html
