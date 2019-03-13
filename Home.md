@@ -1,16 +1,14 @@
 Welcome to the cube-tools wiki!
 
-Some fun stuff to do with these tools are
-* [Demos](demos)
-
 IFU File Formats
 * [Default File Formats](Default-File-Formats)
 
-Developers
+Developers and Beta Testers
 * [How to Run Tests](How-to-Run-Tests)
+* [Developer Information](Developer-Information)
 * [Release Procedures](Release-Procedures)
+* [0.3 Beta Install Instructions](0.3-Beta-Install-Instructions)
+* [Github Branch Testing in a Conda Environment](Github-Branch-Testing-in-a-Conda-Environment)
 
 Some information from the [Trello board](https://trello.com/b/WmEl9LYa/cuebviz-i-ii-iii) now in the wiki
   * [References and Resources](References-and-Resources)
-  * [Use cases, test data sets, UI Sketch](Use-cases,-test-data-sets,-UI-sketch)
-  * [Alpha Testing Instructions](https://github.com/spacetelescope/cubeviz/wiki/Alpha-Testing-Instructions)
